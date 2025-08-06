@@ -1,10 +1,7 @@
 .contenedorp {
     background-color: white;
     margin: auto;
-    height: 900px;
-    width: 1900px;
-    border-radius: 20px 0px 5px 0px;
-    border: 1px solid;
+    height: 800px;
 }
 
 .nav {
@@ -29,7 +26,8 @@
 }
 
 .perfil {
-    margin-right: 850px;
+    position: relative;
+    right: 860px;
 }
 
 .partebaja {
@@ -44,7 +42,7 @@
     margin-left: 60px;
 }
 
-img {
+.kaneki {
     height: 150px;
     width: 150px;
     margin: 60px 0px 0px 75px;
@@ -89,151 +87,99 @@ img {
     width: 500px;
     border: solid 1px;
     border-radius: 0px 30px 0px 30px;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
     position: relative;
     left: 1000px;
-    bottom: 710px;
+    bottom: 730px;
     text-align: center;
     box-shadow: 4px 2px 4px 2px;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;   
 }
 
-.amst1 {
-    position: relative;
-    right: 10px;
-    top: 10px;
-    font-size: large;
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-}
-
-.amst2 {
-    position: relative;
-    top: 35px;
-    left: 15px;
-    font-size: large;
-    font-family:'Times New Roman', Times, serif;
-}
-
-
-.sahur {
-    position: relative;
+.fotofriend {
     height: 55px;
     width: 55px;
-    margin-right: 700px;
-    bottom: 150px;
-    left: 30px;
-    border: 1px solid;
-    border-color: greenyellow;
+    border-radius: 50px;
+    border: 2px solid;
+    border-color: blueviolet;
 }
 
-.bombardiro {
-    height: 55px;
-    width: 55px;
+.accept, .accept2, .deny, .deny2 {
+    border-radius: 60px;
+    height: 40px;
+    width: 40px;
+    border-color: palevioletred;
+    background-color: rgb(172, 168, 168);
+}
+
+.accept, .deny{
     position: relative;
+    bottom: 155px;
+    left: 90px;
+}
+
+.accept2, .deny2 {
+    position: relative;
+    bottom: 75px;
+    left: 25px;
+}
+
+.amst1, .amst2 {
+    margin-top: 60px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#sahur {
+    position: relative;
+    bottom: 130px;
+}
+
+#cocodrillo {
+    position: relative;
+    bottom: 50px;
     right: 65px;
-    bottom: 200px;
-    border: 1px solid;
-    border-color: red;
-}
-
-.accept {
-    background-color: rgb(190, 185, 185);
-    position: relative;
-    bottom: 290px;
-    left: 80px;
-    border-radius: 30px;
-    border-color: palevioletred;
-    text-align: center;
-    height: 40px;
-    width: 40px;
-}
-
-.accept2 {
-    background-color: rgb(170, 166, 166);
-    position: relative;
-    bottom: 225px;
-    left: 80px;
-    border-radius: 50px;
-    height: 40px;
-    width: 40px;
-    text-align: center;
-    border-color: palevioletred;
-}
-
-.deny {
-    background-color: rgb(170, 166, 166);
-    position: relative;
-    bottom: 290px;
-    left: 40px;
-    border-radius: 30px;
-    border-color: palevioletred;
-    text-align: center;
-    height: 40px;
-    width: 40px;
-}
-
-.deny2 {
-    background-color: rgb(170, 166, 166);
-    position: relative;
-    bottom: 225px;
-    left: 40px;
-    border-radius: 50px;
-    height: 40px;
-    width: 40px;
-    text-align: center;
-    border-color: palevioletred;
 }
 
 .contenedor5 {
     display: flex;
     flex-direction: column;
+    text-align: center;
+    position: relative;
+    height: 450px;
+    width: 500px;
+    left: 1005px;
+    bottom: 720px;
     border: 1px solid;
     border-radius: 20px 0px 20px 0px;
-    box-shadow: 4px 2px 4px 2px;
-    height: 370px;
-    width: 600px;
-    position: relative;
-    left: 980px;
-    bottom: 680px;
-    text-align: center;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;;
 }
 
-.tralala {
-    height: 55px;
-    width: 55px;
-    position: relative;
-    bottom: 320px;
-    left: 35px;
-    border: 1px solid;
-    border-color:deeppink
+.amst3, .amst4, .amst5, .amst6 {
+    margin-top: 40px;
 }
 
-.capuccina {
-    height: 55px;
-    width: 55px;
+#tralala {
     position: relative;
-    bottom: 250px;
-    right: 105px;
-    border: 1px solid;
-    border-color: blue;
+    bottom: 330px;
 }
 
-.patapim {
-    height: 55px;
-    width: 55px;
+#ballerina {
     position: relative;
-    bottom: 180px;
-    right: 240px;
-    border: 1px solid;
-    border-color:chartreuse
+    bottom: 240px;
+    right: 80px;
 }
 
-.Bananini {
-    height: 55px;
-    width: 55px;
+#patapim {
     position: relative;
-    bottom: 105px;
-    right: 380px;
-    border: 1px solid;
-    border-color: gold;
+    bottom: 150px;
+    right: 140px;
+}
+
+#bananini {
+    position: relative;
+    bottom: 50px;
+    right: 205px;
 }
